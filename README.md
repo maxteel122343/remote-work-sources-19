@@ -14,6 +14,10 @@ The source repositories remain authoritative. Their contents and licenses can ch
 
 See [sources/SOURCES.md](sources/SOURCES.md) for all 19 entries, upstream links, license status, and snapshot status.
 
+## Current snapshot size
+
+At the published `main` revision, the repository contains 1,258 tracked files totaling about 28.5 MB (27.2 MiB), including source snapshots and catalog/attribution files. This is below a 200 MB limit, but exceeds a 1,000-file limit. For an AI Studio project with that file cap, create a curated app-specific import or split the source bundle.
+
 ## Repositories with a license identified by GitHub
 
 | Repository | Declared license |
