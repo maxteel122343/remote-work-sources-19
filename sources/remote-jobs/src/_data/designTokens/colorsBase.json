@@ -1,0 +1,39 @@
+{
+  "title": "Colors",
+  "description": "Hex color codes that can be shared, cross-platform. They can be converted at point of usage, such as HSL for web or CMYK for print. neutral and vibrant colors are converted to color palettes, fixed colors are kept as they are",
+  "shades_neutral": [
+    {
+      "name": "Gray",
+      "value": "#64748B"
+    }
+  ],
+  "shades_vibrant": [],
+  "light_dark": [
+    {
+      "name": "Indigo",
+      "value": "#6366F1"
+    },
+    {
+      "name": "Teal",
+      "value": "#14B8A6"
+    },
+    {
+      "name": "Cyan",
+      "value": "#22D3EE"
+    },
+    {
+      "name": "Periwinkle",
+      "value": "#818CF8"
+    }
+  ],
+  "standalone": [
+    {
+      "name": "Dark",
+      "value": "#090E1A"
+    },
+    {
+      "name": "Light",
+      "value": "#F5F7FF"
+    }
+  ]
+}

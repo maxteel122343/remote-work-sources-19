@@ -1,0 +1,6 @@
+{% include "schemas/WebSite.njk" %}
+{% include "schemas/BreadcrumbList.njk" %}
+
+{% if schema %}
+  {%- include "schemas/" + schema + ".njk" -%}
+{% endif %}

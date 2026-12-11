@@ -1,0 +1,20 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-type: direct
+      - dependency-type: indirect
+    ignore:
+      # Tailwind 4 is a CSS-first rewrite (new PostCSS plugin, no JS config) —
+      # needs a planned migration of the design-token pipeline, not a bot bump.
+      - dependency-name: tailwindcss
+        update-types:
+          - version-update:semver-major
+      # markdown-it-prism (latest 4.0.0) pins its peer to markdown-it <15,
+      # so 15.x can't install until the plugin catches up.
+      - dependency-name: markdown-it
+        update-types:
+          - version-update:semver-major

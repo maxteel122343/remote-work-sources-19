@@ -1,0 +1,23 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "{{ meta.url }}#website",
+        "url": "{{ meta.url }}",
+        "name": "{{ meta.siteName }}",
+        "description": "{{ meta.siteDescription }}",
+        "inLanguage": "{{ meta.locale }}",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "{{ meta.url }}/companies/?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+</script>
