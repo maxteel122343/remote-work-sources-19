@@ -10,13 +10,22 @@ This repository brings together snapshots of the 19 remote-work source forks own
 
 The source repositories remain authoritative. Their contents and licenses can change; check the upstream source and applicable permissions before reuse. A public GitHub repository is not, by itself, permission to republish its contents.
 
+## CareerHub V1 documentation and AI Studio use
+
+The CareerHub product specification and reusable app-building guide are in [`docs/careerhub/`](docs/careerhub/):
+
+- [CareerHub V1 specification](docs/careerhub/ESPECIFICACAO_V1_CAREERHUB.md)
+- [Reusable app-building guide and prompts](docs/careerhub/GUIA_MESTRE_ESTRUTURACAO_E_PROMPT_APPS.md)
+
+This repository is a catalog of source snapshots, not a single CareerHub application codebase. Individual snapshots can contain reusable code or scripts; assess each fork's permission, purpose, stack, security and tests before adapting it. For CareerHub, [`maxteel122343/remote-jobs`](https://github.com/maxteel122343/remote-jobs) is a candidate Web/company-directory starting point, [`maxteel122343/JobList`](https://github.com/maxteel122343/JobList) is a job-board directory, and [`maxteel122343/remote-working-list`](https://github.com/maxteel122343/remote-working-list) includes a source list and export scripts. None alone provides the complete CareerHub V1 or proves current job openings. Do not import this entire 19-source bundle as one AI Studio app project; use selected forks/assets and verify the import limit.
+
 ## Catalog
 
 See [sources/SOURCES.md](sources/SOURCES.md) for all 19 entries, upstream links, license status, and snapshot status.
 
 ## Current snapshot size
 
-At the published `main` revision, the repository contains 1,258 tracked files totaling about 28.5 MB (27.2 MiB), including source snapshots and catalog/attribution files. This is below a 200 MB limit, but exceeds a 1,000-file limit. For an AI Studio project with that file cap, create a curated app-specific import or split the source bundle.
+With the CareerHub documentation on this branch, the repository contains 1,260 tracked files totaling about 28.7 MB (27.3 MiB), including source snapshots and catalog/attribution files. This is below a 200 MB limit, but exceeds a 1,000-file limit. For an AI Studio project with that file cap, create a curated app-specific import or split the source bundle.
 
 ## Repositories with a license identified by GitHub
 
